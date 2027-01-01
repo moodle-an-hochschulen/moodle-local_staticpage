@@ -4,6 +4,10 @@ moodle-local_staticpage
 Changes
 -------
 
+### Unreleased
+
+* 2027-01-01 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v5.2-r3
 
 * 2026-11-15 - Tests: Cover the non-2xx path and the connection error path of the availability check with config values which are only respected on the Behat test site, as the result for the clean URLs depends on the webserver, and add Behat scenarios for the redirect to the canonical clean URL if Apache mod_rewrite is forced.
